@@ -179,6 +179,7 @@ python training/step4_export_onnx.py
 
 The fine-tuned **faster-whisper** model is ~235 MB (too large for GitHub), so it is
 hosted separately. Download it and extract so the folder lives at the repo root:
+drive link:https://drive.google.com/drive/folders/1owUhVRSPIEkyRCvos3jSXYfpKxtbyMO-?usp=sharing
 
 ```
 guardian_eye/
@@ -215,6 +216,7 @@ guaard_venv\Scripts\activate
 These two features call cloud APIs. For security the keys are **not** stored in
 this repo — set them as environment variables before running. The project's keys
 are provided in `keys.txt` in the private OneDrive submission:
+drive link :https://drive.google.com/drive/folders/1owUhVRSPIEkyRCvos3jSXYfpKxtbyMO-?usp=sharing
 
 ```
 set GEMINI_API_KEY=your_key_here
