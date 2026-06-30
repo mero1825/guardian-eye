@@ -1,0 +1,45 @@
+# ─── Python virtual environments ───────────────────────────────
+# Recreated by create_run_env.bat / create_train_env.bat — never commit.
+guaard_venv/
+train_venv/
+*_venv/
+venv/
+.venv/
+
+# ─── Python caches ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ─── Large voice-command ASR model (faster-whisper, ~235 MB) ───
+# Exceeds GitHub's 100 MB/file limit — hosted externally.
+# See "Voice-command model" in README.md for the download link.
+faster-whisper-model/
+# The exported zip is hosted on OneDrive/Drive, never committed.
+*.zip
+faster-whisper-model.zip
+
+# ─── Legacy PaddleOCR quantized models (UNUSED) ────────────────
+# The app now uses EasyOCR, which downloads its own models on first run.
+models/ocr/
+
+# ─── Secrets — never commit API keys ───────────────────────────
+keys.txt
+keys.env
+*.key
+.env
+
+# ─── Backups / scratch ─────────────────────────────────────────
+*.bak
+main.py.paddle.bak
+
+# ─── IMX500 calibration images (user-supplied, can be large) ───
+imx500/calibration_images/
+
+# ─── OS / editor cruft ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

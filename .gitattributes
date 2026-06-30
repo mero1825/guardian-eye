@@ -1,0 +1,22 @@
+# Treat model weights and native binaries as binary — never apply EOL conversion.
+*.onnx   binary
+*.pt     binary
+*.pth    binary
+*.bin    binary
+*.exe    binary
+*.dll    binary
+*.ort    binary
+*.rar    binary
+*.zip    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+
+# Piper espeak-ng-data are extensionless data files — keep their bytes untouched.
+piper/espeak-ng-data/** -text
+
+# Normalize source/text files to LF in the repo (checked out native on Windows).
+*.py     text eol=lf
+*.md     text eol=lf
+*.yaml   text eol=lf
+*.txt    text eol=lf

@@ -1,0 +1,11 @@
+# IMX500 quantization dependencies
+# Install in train_venv before running step1_quantize_mct.py
+#
+#   pip install -r imx500/requirements_imx500.txt
+
+model-compression-toolkit>=2.1.0
+onnx>=1.14.0
+onnxruntime>=1.18.0
+opencv-python>=4.8.0
+numpy<2.0
+pyyaml

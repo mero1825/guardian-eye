@@ -1,0 +1,27 @@
+# Guardian Eye — Windows requirements
+# Install: pip install -r requirements.txt
+
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+numpy<2.0
+torch>=2.3.0
+torchvision>=0.18.0
+onnxruntime>=1.18.0
+
+# OCR — EasyOCR (ARM64-compatible; replaces PaddleOCR which has no Raspberry Pi/ARM build)
+easyocr==1.7.2
+
+sounddevice>=0.4.6
+openai-whisper>=20240930
+symspellpy>=6.7.7
+arabic-reshaper
+python-bidi
+lapx
+
+# ── Voice features (scene description + navigation) ──────────────
+# These are optional — the core app runs without them.
+# Set GEMINI_API_KEY, MAPS_API_KEY, ORIGIN_LAT, ORIGIN_LON env vars to enable.
+faster-whisper>=1.0.3
+googlemaps>=4.10.0
+google-generativeai>=0.7.0
+openwakeword>=0.6.0
